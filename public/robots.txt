@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /parent-portal
+Allow: /tutor-portal
+Allow: /curriculum
+Allow: /contact
+Allow: /careers
+Allow: /careers/
+Allow: /jobs
+Allow: /jobs/
+Allow: /register/parent
+Allow: /register/tutor
+
+Sitemap: https://adortutorial.com/sitemap.xml

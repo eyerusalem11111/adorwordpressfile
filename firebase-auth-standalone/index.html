@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ador Tutorial Center | 1-on-1 Academic Tutoring</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts for sleek typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card" id="authCard">
+      <!-- Brand Header -->
+      <header class="auth-header">
+        <div class="brand-badge">
+          <img src="../public/ador-logo.png" alt="Ador Tutorial Center Logo" class="brand-icon" style="width: 32px; height: 32px; object-fit: contain;" />
+        </div>
+        <h1 class="brand-title" id="cardTitle">Welcome Back</h1>
+        <p class="brand-subtitle" id="cardSubtitle">Sign in with your email and password to access your secure dashboard.</p>
+      </header>
+
+      <!-- Global Alert Feedback Container -->
+      <div class="alert-box hidden" id="alertBox" role="alert">
+        <span class="alert-icon" id="alertIcon"></span>
+        <div class="alert-content">
+          <p class="alert-title" id="alertTitle"></p>
+          <p class="alert-message" id="alertMessage"></p>
+        </div>
+        <button type="button" class="alert-close" id="alertCloseBtn" aria-label="Close notification">&times;</button>
+      </div>
+
+      <!-- Tab Navigation (Sign In vs Sign Up) -->
+      <nav class="auth-tabs" id="authTabs" role="tablist">
+        <button type="button" class="tab-btn active" id="tabSignIn" role="tab" aria-selected="true">Sign In</button>
+        <button type="button" class="tab-btn" id="tabSignUp" role="tab" aria-selected="false">Create Account</button>
+      </nav>
+
+      <!-- VIEW 1: SIGN IN FORM -->
+      <form class="auth-form" id="signInForm" toolname="sign_in" tooldescription="Sign in with email and password" data-webmcp="sign_in" novalidate>
+        <div class="form-group">
+          <label for="signInEmail">Email Address</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <input type="email" id="signInEmail" placeholder="name@domain.com (Gmail, Yahoo, Outlook, custom)" autocomplete="email" required />
+          </div>
+          <span class="field-error" id="signInEmailError"></span>
+        </div>
+
+        <div class="form-group">
+          <div class="field-header">
+            <label for="signInPassword">Password</label>
+            <button type="button" class="link-btn" id="forgotPasswordLink">Forgot password?</button>
+          </div>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input type="password" id="signInPassword" placeholder="Enter your password" autocomplete="current-password" required />
+            <button type="button" class="toggle-password-btn" data-target="signInPassword" aria-label="Toggle password visibility">
+              <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="signInPasswordError"></span>
+        </div>
+
+        <button type="submit" class="submit-btn" id="signInSubmitBtn">
+          <span class="btn-spinner hidden" id="signInSpinner"></span>
+          <span class="btn-text">Sign In to Dashboard</span>
+        </button>
+      </form>
+
+      <!-- VIEW 2: SIGN UP FORM -->
+      <form class="auth-form hidden" id="signUpForm" toolname="create_account" tooldescription="Create a new user account" data-webmcp="create_account" novalidate>
+        <div class="form-group">
+          <label for="signUpEmail">Email Address</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <input type="email" id="signUpEmail" placeholder="Any valid address (e.g. user@company.edu)" autocomplete="email" required />
+          </div>
+          <span class="field-error" id="signUpEmailError"></span>
+          <span class="field-hint">Supports all domains: Yahoo, Outlook, iCloud, Gmail, work & educational emails.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="signUpPassword">Password</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input type="password" id="signUpPassword" placeholder="Minimum 6 characters" autocomplete="new-password" required />
+            <button type="button" class="toggle-password-btn" data-target="signUpPassword" aria-label="Toggle password visibility">
+              <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="signUpPasswordError"></span>
+          <!-- Dynamic Strength Meter -->
+          <div class="strength-bar" id="strengthBar"><span class="strength-fill" id="strengthFill"></span></div>
+          <span class="strength-text" id="strengthText">Password strength: Weak</span>
+        </div>
+
+        <div class="form-group">
+          <label for="signUpPasswordConfirm">Confirm Password</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input type="password" id="signUpPasswordConfirm" placeholder="Re-enter password to match" autocomplete="new-password" required />
+            <button type="button" class="toggle-password-btn" data-target="signUpPasswordConfirm" aria-label="Toggle password visibility">
+              <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="signUpPasswordConfirmError"></span>
+        </div>
+
+        <button type="submit" class="submit-btn" id="signUpSubmitBtn">
+          <span class="btn-spinner hidden" id="signUpSpinner"></span>
+          <span class="btn-text">Create Free Account</span>
+        </button>
+      </form>
+
+      <!-- VIEW 3: FORGOT PASSWORD FLOW -->
+      <form class="auth-form hidden" id="forgotForm" novalidate>
+        <div class="form-group">
+          <label for="forgotEmail">Registered Email Address</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <input type="email" id="forgotEmail" placeholder="Enter your email to receive recovery instructions" autocomplete="email" required />
+          </div>
+          <span class="field-error" id="forgotEmailError"></span>
+          <span class="field-hint">We protect your privacy. You will receive an automated link if an account exists.</span>
+        </div>
+
+        <button type="submit" class="submit-btn" id="forgotSubmitBtn">
+          <span class="btn-spinner hidden" id="forgotSpinner"></span>
+          <span class="btn-text">Send Password Reset Link</span>
+        </button>
+
+        <button type="button" class="back-link-btn" id="backToSignInBtn">
+          &larr; Back to Sign In
+        </button>
+      </form>
+
+      <!-- VIEW 4: AUTHENTICATED PROTECTED DASHBOARD VIEW -->
+      <div class="dashboard-view hidden" id="dashboardView">
+        <div class="user-profile-badge">
+          <div class="avatar-circle" id="userAvatar">U</div>
+          <div class="user-meta">
+            <h2 class="user-name" id="userEmailDisplay">user@domain.com</h2>
+            <span class="status-pill verified" id="emailStatusPill">Email Verified</span>
+          </div>
+        </div>
+
+        <!-- Verification Banner (When unverified) -->
+        <div class="verification-notice hidden" id="verificationNotice">
+          <div class="notice-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="notice-body">
+            <strong>Verify your email address</strong>
+            <p>Please check your inbox and verify your email to unlock all protected dashboard sections.</p>
+            <button type="button" class="resend-verify-btn" id="resendVerifyBtn">Resend Verification Email</button>
+            <button type="button" class="refresh-verify-btn" id="refreshVerifyBtn">I Have Verified (Check Status)</button>
+          </div>
+        </div>
+
+        <div class="protected-content" id="protectedContent">
+          <h3>Protected Application Console</h3>
+          <p>You have successfully authenticated with Firebase modular SDK. Your session is cryptographically guarded.</p>
+          <div class="info-grid">
+            <div class="info-card">
+              <span class="info-label">Authentication Provider</span>
+              <span class="info-val">Firebase Auth v10+ (Modular)</span>
+            </div>
+            <div class="info-card">
+              <span class="info-label">User UID</span>
+              <code class="info-code" id="userUidDisplay">-</code>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="signout-btn" id="signOutBtn">
+          Sign Out of Account
+        </button>
+      </div>
+
+      <!-- Footer Security Note -->
+      <footer class="auth-footer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>End-to-End Encrypted &bull; Firebase Authentication Modular v10+</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Modular JavaScript Application -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

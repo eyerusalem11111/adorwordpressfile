@@ -1,0 +1,538 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --ador-blue: #004AAD;
+  --ador-white: #FFFFFF;
+  --ador-canvas-bg: #FFFFFF;
+  --ador-canvas-fg: #004AAD;
+  --ador-card-bg: #FFFFFF;
+  --ador-card-border: #004AAD;
+  --ador-accent: #004AAD;
+}
+
+html.dark,
+html[data-theme="dark"] {
+  --ador-canvas-bg: #040D1A;
+  --ador-canvas-fg: #FFFFFF;
+  --ador-card-bg: #004AAD;
+  --ador-card-border: #FFFFFF;
+  --ador-accent: #FFFFFF;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    overflow-x: hidden;
+    max-width: 100vw;
+    width: 100%;
+  }
+
+  body,
+  #root {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    max-width: 100vw;
+    width: 100%;
+    background-color: var(--ador-canvas-bg);
+    color: var(--ador-canvas-fg);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Native <option> elements inside <select> dropdowns */
+select option {
+  background-color: #FFFFFF;
+  color: #004AAD;
+  font-weight: 600;
+}
+
+html.dark select option,
+html[data-theme="dark"] select option {
+  background-color: #004AAD;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   HERO & COMPONENT LAYOUT UTILITIES
+   ========================================================================== */
+.hero-fullbleed-banner {
+  background-color: #004AAD;
+  color: #FFFFFF;
+  border: 2px solid #004AAD;
+  overflow: hidden;
+}
+
+html.dark .hero-fullbleed-banner,
+html[data-theme="dark"] .hero-fullbleed-banner {
+  border: 2px solid #FFFFFF;
+}
+
+.hero-action-btn {
+  min-width: 155px;
+  height: 42px;
+  max-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 14px;
+  white-space: nowrap;
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   KEYFRAME ANIMATIONS & HARDWARE-ACCELERATED TRANSITIONS
+   ========================================================================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes multiDirectionLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-48px, 0, 0) scale(0.95);
+  }
+  65% {
+    transform: translate3d(4px, 0, 0) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes multiDirectionRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(48px, 0, 0) scale(0.95);
+  }
+  65% {
+    transform: translate3d(-4px, 0, 0) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes multiDirectionUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0) scale(0.95);
+  }
+  65% {
+    transform: translate3d(0, -4px, 0) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes splitYEntrance {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) scaleY(0.5) translate3d(0, 24px, 0);
+    transform-origin: center top;
+  }
+  60% {
+    transform: perspective(1000px) scaleY(1.04) translate3d(0, -3px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) scaleY(1) translate3d(0, 0, 0);
+    transform-origin: center top;
+  }
+}
+
+@keyframes flip3D {
+  0% {
+    opacity: 0;
+    transform: perspective(1200px) rotateY(-28deg) rotateX(8deg) scale(0.92);
+  }
+  65% {
+    transform: perspective(1200px) rotateY(4deg) rotateX(-2deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1200px) rotateY(0deg) rotateX(0deg) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-multi-left {
+  animation: multiDirectionLeft 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-multi-right {
+  animation: multiDirectionRight 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-multi-up {
+  animation: multiDirectionUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-split-y {
+  animation: splitYEntrance 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-flip-3d {
+  animation: flip3D 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes heroSlideInFromRightSpring {
+  0% {
+    opacity: 0;
+    transform: translate3d(80px, 0, 0);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(-6px, 0, 0);
+  }
+  85% {
+    transform: translate3d(2px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-slide-in-right {
+  will-change: transform, opacity;
+  animation: heroSlideInFromRightSpring 0.72s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.hero-slide-in-right-delay-1 {
+  will-change: transform, opacity;
+  animation: heroSlideInFromRightSpring 0.72s cubic-bezier(0.34, 1.56, 0.64, 1) 0.08s both;
+}
+
+.hero-slide-in-right-delay-2 {
+  will-change: transform, opacity;
+  animation: heroSlideInFromRightSpring 0.72s cubic-bezier(0.34, 1.56, 0.64, 1) 0.16s both;
+}
+
+.hero-slide-in-right-delay-3 {
+  will-change: transform, opacity;
+  animation: heroSlideInFromRightSpring 0.72s cubic-bezier(0.34, 1.56, 0.64, 1) 0.24s both;
+}
+
+.mission-book-left {
+  transform-origin: right center;
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease-out;
+  will-change: transform, opacity;
+}
+
+.mission-book-left.is-closed {
+  opacity: 0;
+  transform: perspective(1400px) rotateY(68deg) scale(0.92);
+}
+
+.mission-book-left.is-open {
+  opacity: 1;
+  transform: perspective(1400px) rotateY(0deg) scale(1);
+}
+
+.vision-book-right {
+  transform-origin: left center;
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease-out;
+  will-change: transform, opacity;
+}
+
+.vision-book-right.is-closed {
+  opacity: 0;
+  transform: perspective(1400px) rotateY(-68deg) scale(0.92);
+}
+
+.vision-book-right.is-open {
+  opacity: 1;
+  transform: perspective(1400px) rotateY(0deg) scale(1);
+}
+
+@keyframes bentoPrismDropIn {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) translate3d(0, 36px, -40px) rotateX(14deg) scale(0.92);
+  }
+  70% {
+    opacity: 1;
+    transform: perspective(1000px) translate3d(0, -3px, 6px) rotateX(-2deg) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) translate3d(0, 0, 0) rotateX(0deg) scale(1);
+  }
+}
+
+.bento-prism-card-enter {
+  animation: bentoPrismDropIn 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes pixelGatherInward {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(var(--tx, var(--px-tx, 80px)), var(--ty, var(--px-ty, 60px)), 0) scale(0.22) rotate(14deg);
+    border-radius: 6px;
+  }
+  50% {
+    opacity: 0.85;
+    transform: translate3d(calc(var(--tx, var(--px-tx, 80px)) * 0.12), calc(var(--ty, var(--px-ty, 60px)) * 0.12), 0) scale(1.04) rotate(0deg);
+    border-radius: 2px;
+  }
+  80% {
+    opacity: 0.45;
+    transform: translate3d(0, 0, 0) scale(1);
+    border-radius: 0px;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes cardPixelMaterialize {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.92);
+  }
+  45% {
+    opacity: 0.65;
+    transform: translate3d(0, 4px, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-pixel-gather-tile {
+  animation: pixelGatherInward 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-card-pixel-materialize {
+  animation: cardPixelMaterialize 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.faq-item-card {
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.faq-icon-morph {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease;
+}
+
+.timeline-milestone-card {
+  transition:
+    opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+  will-change: transform, opacity;
+}
+
+.timeline-milestone-card.hidden-left {
+  opacity: 0;
+  transform: translate3d(-56px, 14px, 0) scale(0.95);
+}
+
+.timeline-milestone-card.hidden-right {
+  opacity: 0;
+  transform: translate3d(56px, 14px, 0) scale(0.95);
+}
+
+.timeline-milestone-card.in-focus {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* ==========================================================================
+   PDF VIEWER & MODAL VIEWPORT CONTAINMENT
+   ========================================================================== */
+.pdf-viewer-viewport {
+  overflow-y: scroll;
+  overflow-x: auto;
+  scrollbar-gutter: stable both-inline;
+  contain: layout paint;
+  min-height: 280px;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pdf-page-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background-color: #FFFFFF;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.app-modal-container {
+  max-height: 92vh;
+  max-height: 92dvh;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  overscroll-behavior: contain;
+}
+
+.app-modal-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 2.5rem;
+  scroll-padding-top: 1.5rem;
+  scroll-padding-bottom: 40vh;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  .app-modal-body input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  .app-modal-body select,
+  .app-modal-body textarea {
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+  }
+}
+
+.monthly-report-modal-window {
+  height: 90vh;
+  height: 90dvh;
+  max-height: 90vh;
+  max-height: 90dvh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   DISTINCT BUTTON PRESS & ACTIVE STATE FEEDBACK + DARK MODE 1-ON-1 VISIBILITY
+   ========================================================================== */
+button,
+[role="button"] {
+  opacity: 1;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.14s ease, box-shadow 0.14s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+button:active:not(:disabled),
+[role="button"]:active:not(:disabled),
+button[aria-pressed="true"],
+button[aria-selected="true"],
+.btn-pressed {
+  opacity: 0.78 !important;
+  transform: translateY(1px) scale(0.985) !important;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.28), 0 0 0 2px currentColor !important;
+}
+
+html.dark .hero-stats-bar,
+html[data-theme="dark"] .hero-stats-bar,
+html.dark .hero-stats-bar *,
+html[data-theme="dark"] .hero-stats-bar * {
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+}
+
+#ador-confirm-telegram-btn,
+#ador-confirm-telegram-btn:link,
+#ador-confirm-telegram-btn:visited,
+#ador-confirm-telegram-btn:hover,
+#ador-confirm-telegram-btn:active,
+#ador-confirm-telegram-btn:focus,
+#ador-confirm-telegram-btn *,
+.ador-white-cta-btn,
+.ador-white-cta-btn:link,
+.ador-white-cta-btn:visited,
+.ador-white-cta-btn:hover,
+.ador-white-cta-btn:active,
+.ador-white-cta-btn:focus,
+.ador-white-cta-btn * {
+  background-color: #FFFFFF !important;
+  color: #004AAD !important;
+  -webkit-text-fill-color: #004AAD !important;
+  font-weight: 700 !important;
+}
+
+#sticky-account-pill-toolbar,
+#sticky-account-pill-toolbar > span,
+#sticky-account-pill-toolbar > button {
+  border-radius: 9999px !important;
+}
+
+#sticky-account-pill-toolbar > span.bg-white,
+#sticky-account-pill-toolbar > button,
+#sticky-account-pill-toolbar > button > span {
+  background-color: #FFFFFF !important;
+  color: #004AAD !important;
+  -webkit-text-fill-color: #004AAD !important;
+  font-weight: 700 !important;
+}
+
+#sticky-account-pill-wrapper {
+  position: fixed !important;
+  bottom: 1rem !important;
+  left: 0 !important;
+  right: 0 !important;
+  inset-inline: 0 !important;
+  margin: 0 !important;
+  transform: none !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  z-index: 9999 !important;
+}
+
+#sticky-account-pill-toolbar {
+  pointer-events: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  left: auto !important;
+  right: auto !important;
+  transform: none !important;
+}
+

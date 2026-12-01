@@ -1,0 +1,1432 @@
+{
+  "payments": [
+    {
+      "parentId": "AP5742",
+      "parentName": "parent0001",
+      "parentEmail": "parent0001@gmail.com",
+      "studentName": "student0001",
+      "month": "First Month (Meskerem / Month 1)",
+      "method": "Commercial Bank of Ethiopia (CBE)",
+      "reference": "TXN-622185804",
+      "amount": 4500,
+      "screenshotUrl": "",
+      "id": "pay-1796143506751",
+      "status": "pending",
+      "date": "2026-12-01",
+      "updatedAt": 1796143506751
+    },
+    {
+      "parentId": "AP5742",
+      "parentName": "parent0001",
+      "parentEmail": "parent0001@gmail.com",
+      "studentName": "student0001",
+      "month": "First Month (Meskerem / Month 1)",
+      "method": "Commercial Bank of Ethiopia (CBE)",
+      "reference": "TXN-789705089",
+      "amount": 4500,
+      "screenshotUrl": "",
+      "id": "pay-1796143200201",
+      "status": "pending",
+      "date": "2026-12-01",
+      "updatedAt": 1796143200201
+    },
+    {
+      "id": "pay-AP5742",
+      "parentId": "AP5742",
+      "parentName": "parent0001",
+      "parentEmail": "parent0001@gmail.com",
+      "studentName": "student0001",
+      "month": "Initial Placement",
+      "method": "Commercial Bank of Ethiopia (CBE)",
+      "reference": "INTAKE-AP5742",
+      "amount": 2500,
+      "screenshotUrl": "",
+      "status": "approved",
+      "date": "2026-12-01",
+      "adminNotes": "19-Point Intake for Grade 8 in Bole",
+      "createdAt": 1796143082988,
+      "updatedAt": 1796143125457
+    },
+    {
+      "id": "pay-1796143082989",
+      "parentId": "AO0001",
+      "parentName": "parent0001",
+      "parentEmail": "parent0001@gmail.com",
+      "studentName": "student0001",
+      "month": "Initial Placement",
+      "method": "Commercial Bank of Ethiopia (CBE)",
+      "reference": "INTAKE-082989",
+      "amount": 2500,
+      "screenshotUrl": "",
+      "status": "pending",
+      "date": "2026-12-01",
+      "adminNotes": "19-Point Intake for Grade 8 in Bole",
+      "createdAt": 1796143082989,
+      "updatedAt": 1796143082989
+    }
+  ],
+  "tutors": [
+    {
+      "id": "AT4741",
+      "name": "tutor00026",
+      "fullName": "tutor00026",
+      "email": "tutor00026@gmail.com",
+      "phone": "0908 090 687",
+      "phoneNumber": "0908 090 687",
+      "mobileNumber": "0967 564 590",
+      "telegramUsername": "@tutor00026",
+      "gender": "Male",
+      "religion": "Orthodox",
+      "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+      "specificArea": "CMC",
+      "qualificationTier": "BSc/BA/LLB",
+      "fieldOfStudy": "software",
+      "studentAcademicYear": "",
+      "yearsOfExperience": "1-3 Years",
+      "tutorTeachingPreferences": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "preferredLocations": [
+        "Bole",
+        "CMC / Ayat",
+        "Bole Medhanialem"
+      ],
+      "internationalCurriculums": [],
+      "avatarUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "profilePictureUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "profilePhotoUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "specialties": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "education": "BSc/BA/LLB in software",
+      "profileStatus": "PROFILE_APPROVED",
+      "membership500Status": "VERIFIED",
+      "accreditationStatus": "approved",
+      "membershipStatus": "verified",
+      "membershipMethod": "Commercial Bank of Ethiopia (CBE)",
+      "membershipReference": "fghkgklhuo8807",
+      "membershipDate": "2026-11-18",
+      "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+      "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+      "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+      "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+      "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+      "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+      "universityStudentIdUrl": "",
+      "documents": [
+        {
+          "field": "highestTierDocUrl",
+          "key": "highestTierDocUrl",
+          "category": "highestTierDocUrl",
+          "name": "SWE_Dormitary_request_letter.pdf",
+          "url": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+          "type": "application/pdf",
+          "size": 188084,
+          "uploadedAt": null
+        },
+        {
+          "field": "tempoUrl",
+          "key": "tempoUrl",
+          "category": "tempoUrl",
+          "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+          "url": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+          "type": "application/pdf",
+          "size": 161202,
+          "uploadedAt": null
+        },
+        {
+          "field": "transcriptUrl",
+          "key": "transcriptUrl",
+          "category": "transcriptUrl",
+          "name": "Dormitory_Request_CSE_SWE.pdf",
+          "url": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+          "type": "application/pdf",
+          "size": 301966,
+          "uploadedAt": null
+        },
+        {
+          "field": "entranceExamUrl",
+          "key": "entranceExamUrl",
+          "category": "entranceExamUrl",
+          "name": "Chapter II(2023SE) (2).pdf",
+          "url": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+          "type": "application/pdf",
+          "size": 1060656,
+          "uploadedAt": null
+        },
+        {
+          "field": "cvResumeUrl",
+          "key": "cvResumeUrl",
+          "category": "cvResumeUrl",
+          "name": "SEng2028 Database Course outline.pdf",
+          "url": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+          "type": "application/pdf",
+          "size": 640246,
+          "uploadedAt": null
+        },
+        {
+          "field": "nationalIdUrl",
+          "key": "nationalIdUrl",
+          "category": "nationalIdUrl",
+          "name": "Assignment .pdf",
+          "url": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+          "type": "application/pdf",
+          "size": 179901,
+          "uploadedAt": null
+        },
+        {
+          "field": "membershipReceiptUrl",
+          "key": "membershipReceiptUrl",
+          "category": "membershipReceiptUrl",
+          "name": "membershipReceiptUrl",
+          "url": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211",
+          "type": "image/jpeg",
+          "size": 0,
+          "uploadedAt": 1795026887024
+        }
+      ],
+      "coverLetterText": "good.",
+      "documentMeta": {
+        "highestTierDocUrl": {
+          "name": "SWE_Dormitary_request_letter.pdf",
+          "size": 188084,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:10.996Z",
+          "sha256Hash": "e410b5c7f746ed32be4dd678bf7c64f01f3163fdea59c860269b9856650eca7c",
+          "url": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996"
+        },
+        "tempoUrl": {
+          "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+          "size": 161202,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:48.696Z",
+          "sha256Hash": "89da8a2524df1519701e5b680a6a6731597f5caae4975d8f988bc3803c0bbd8b",
+          "url": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696"
+        },
+        "transcriptUrl": {
+          "name": "Dormitory_Request_CSE_SWE.pdf",
+          "size": 301966,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:20.569Z",
+          "sha256Hash": "d499dc35a48e9c2ba95c33d40712b0fea15e4df5dcb2dcb3419e8d84731baf8a",
+          "url": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569"
+        },
+        "entranceExamUrl": {
+          "name": "Chapter II(2023SE) (2).pdf",
+          "size": 1060656,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:45:50.409Z",
+          "sha256Hash": "a60e578f86916fa533f3e252669113cb30710570bea662e58b5a2d189f12eea2",
+          "url": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409"
+        },
+        "cvResumeUrl": {
+          "name": "SEng2028 Database Course outline.pdf",
+          "size": 640246,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:44.213Z",
+          "sha256Hash": "ea89a127c7b967a0904b6d1692de9ea8ef304d27f1cfcfc46eaf9dac87036b6a",
+          "url": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213"
+        },
+        "nationalIdUrl": {
+          "name": "Assignment .pdf",
+          "size": 179901,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:46:40.107Z",
+          "sha256Hash": "d0e660be8037e004d818bbda5700ee9b9e7bc5d6ed74f8018dfd14caebcae093",
+          "url": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106"
+        },
+        "membershipReceiptUrl": {
+          "url": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211",
+          "name": "membershipReceiptUrl",
+          "type": "image/jpeg",
+          "size": 0
+        }
+      },
+      "submittedAt": "2026-11-17T09:46:49.957Z",
+      "createdAt": 1794908809957,
+      "updatedAt": 1795026887024,
+      "deletedDocFields": {},
+      "password": "123ASas$$",
+      "jobSitePreference": [
+        "In Person/On site"
+      ],
+      "expNationalCurriculum": "Yes",
+      "expInternationalCurriculum": "No",
+      "leadershipExperience": "Yes",
+      "agreedTerms": true,
+      "commissionModel": "60_percent_first_month",
+      "status": "approved",
+      "role": "tutor",
+      "membershipReceiptUrl": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211",
+      "totalHours": 4
+    },
+    {
+      "id": "AT2199",
+      "name": "tutor00027",
+      "fullName": "tutor00027",
+      "email": "tutor00027@gmail.com",
+      "phone": "0978 675 645",
+      "phoneNumber": "0978 675 645",
+      "mobileNumber": "0989 786 756",
+      "telegramUsername": "@tutor00027",
+      "gender": "Male",
+      "religion": "Orthodox",
+      "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+      "specificArea": "CMC",
+      "qualificationTier": "BSc/BA/LLB",
+      "fieldOfStudy": "software",
+      "studentAcademicYear": "",
+      "yearsOfExperience": "1-3 Years",
+      "tutorTeachingPreferences": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "preferredLocations": [
+        "Bole",
+        "CMC / Ayat",
+        "Rwanda"
+      ],
+      "internationalCurriculums": [],
+      "avatarUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "profilePictureUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "profilePhotoUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "specialties": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "education": "BSc/BA/LLB in software",
+      "profileStatus": "PENDING_VERIFICATION",
+      "membership500Status": "UNPAID",
+      "accreditationStatus": "pending",
+      "membershipStatus": "unpaid",
+      "membershipMethod": "Commercial Bank of Ethiopia (CBE)",
+      "membershipReference": "",
+      "membershipDate": "2026-11-18",
+      "highestTierDocUrl": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697",
+      "tempoUrl": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262",
+      "transcriptUrl": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281",
+      "entranceExamUrl": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883",
+      "cvResumeUrl": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770",
+      "nationalIdUrl": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750",
+      "universityStudentIdUrl": "",
+      "documents": [
+        {
+          "field": "highestTierDocUrl",
+          "key": "highestTierDocUrl",
+          "category": "highestTierDocUrl",
+          "name": "chapter2-3.pdf",
+          "url": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697",
+          "type": "application/pdf",
+          "size": 1230466,
+          "uploadedAt": null
+        },
+        {
+          "field": "tempoUrl",
+          "key": "tempoUrl",
+          "category": "tempoUrl",
+          "name": "chapter2-7(Schedule).pdf",
+          "url": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262",
+          "type": "application/pdf",
+          "size": 896820,
+          "uploadedAt": null
+        },
+        {
+          "field": "transcriptUrl",
+          "key": "transcriptUrl",
+          "category": "transcriptUrl",
+          "name": "chapter2-5.pdf",
+          "url": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281",
+          "type": "application/pdf",
+          "size": 1071232,
+          "uploadedAt": null
+        },
+        {
+          "field": "entranceExamUrl",
+          "key": "entranceExamUrl",
+          "category": "entranceExamUrl",
+          "name": "chapter2-9(Schedule).pdf",
+          "url": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883",
+          "type": "application/pdf",
+          "size": 923412,
+          "uploadedAt": null
+        },
+        {
+          "field": "cvResumeUrl",
+          "key": "cvResumeUrl",
+          "category": "cvResumeUrl",
+          "name": "chapter2-6(Schedule).pdf",
+          "url": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770",
+          "type": "application/pdf",
+          "size": 718447,
+          "uploadedAt": null
+        },
+        {
+          "field": "nationalIdUrl",
+          "key": "nationalIdUrl",
+          "category": "nationalIdUrl",
+          "name": "chapter1-1.pdf",
+          "url": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750",
+          "type": "application/pdf",
+          "size": 922280,
+          "uploadedAt": null
+        }
+      ],
+      "coverLetterText": "good.",
+      "documentMeta": {
+        "highestTierDocUrl": {
+          "name": "chapter2-3.pdf",
+          "size": 1230466,
+          "type": "application/pdf",
+          "category": "highestTierDocUrl",
+          "uploadedAt": "2026-11-18T22:05:19.697Z",
+          "sha256Hash": "158f85119bd53a5ee6bb583db0eec8314056249cbb9b429a109d0f4e157a65ba",
+          "url": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697"
+        },
+        "tempoUrl": {
+          "name": "chapter2-7(Schedule).pdf",
+          "size": 896820,
+          "type": "application/pdf",
+          "category": "tempoUrl",
+          "uploadedAt": "2026-11-18T22:05:38.262Z",
+          "sha256Hash": "d5bad1bb19efd57ac9fb7942f6c02ebf2f02cea96ab75613a7f7c1e24397074a",
+          "url": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262"
+        },
+        "transcriptUrl": {
+          "name": "chapter2-5.pdf",
+          "size": 1071232,
+          "type": "application/pdf",
+          "category": "transcriptUrl",
+          "uploadedAt": "2026-11-18T22:05:25.281Z",
+          "sha256Hash": "49977dee141a71f88f7597afaa02f012be4dd52aeda19ad0eda2447320f19de5",
+          "url": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281"
+        },
+        "entranceExamUrl": {
+          "name": "chapter2-9(Schedule).pdf",
+          "size": 923412,
+          "type": "application/pdf",
+          "category": "entranceExamUrl",
+          "uploadedAt": "2026-11-18T22:05:43.883Z",
+          "sha256Hash": "dfe46968c32a7210c4e3999afe2741f511a02440b26f0fd0905a2fd3f2db993f",
+          "url": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883"
+        },
+        "cvResumeUrl": {
+          "name": "chapter2-6(Schedule).pdf",
+          "size": 718447,
+          "type": "application/pdf",
+          "category": "cvResumeUrl",
+          "uploadedAt": "2026-11-18T22:05:31.770Z",
+          "sha256Hash": "a010a5e3f33b5c378d69cbcef9461d8ea800287c47fb48e29d869e40fe96921d",
+          "url": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770"
+        },
+        "nationalIdUrl": {
+          "name": "chapter1-1.pdf",
+          "size": 922280,
+          "type": "application/pdf",
+          "category": "nationalIdUrl",
+          "uploadedAt": "2026-11-18T22:05:49.750Z",
+          "sha256Hash": "363ae1bb006a10ee8a91b26a0f817b0063279537a619c5f4f6af503435116f3c",
+          "url": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750"
+        },
+        "profilePhotoUrl": {
+          "name": "ABCAbebePicture.png",
+          "size": 92821,
+          "type": "image/png",
+          "category": "profilePhotoUrl",
+          "uploadedAt": "2026-11-18T22:05:59.900Z"
+        }
+      },
+      "submittedAt": "2026-11-18T22:05:59.900Z",
+      "createdAt": 1795039559900,
+      "updatedAt": 1795039560193,
+      "deletedDocFields": {}
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job001",
+      "title": "Grade 12 Physics & Chemistry National Exam Preparation",
+      "grade": "Grade 12 (Natural Science)",
+      "subject": "Physics & Chemistry",
+      "curriculum": "Ethiopian National Curriculum",
+      "location": "Bole Atlas, Addis Ababa (In-Person)",
+      "rate": "Per Company Scale",
+      "monthlyEstimate": 12000,
+      "schedule": "Mon, Wed, Fri (4:30 PM - 6:30 PM)",
+      "description": "Looking for an experienced natural science instructor to coach a motivated student preparing for the Ethiopian National University Entrance Examination.",
+      "status": "open",
+      "postedDate": "2026-09-10",
+      "requirements": "Demonstrated experience with Grade 12 Ethiopian Curriculum.",
+      "genderPreference": "Both / No Preference",
+      "capacity": 2,
+      "tutorsNeeded": 2,
+      "filledCount": 3,
+      "isClosed": false,
+      "updatedAt": 1795027622780
+    },
+    {
+      "title": "urgent",
+      "grade": "Grade 12 (Natural Science)",
+      "subject": "Mathematics & Physics",
+      "location": "Adama",
+      "rate": "Per Company Scale",
+      "monthlyEstimate": 8000,
+      "schedule": "Mon, Wed, Fri afternoons",
+      "genderPreference": "Both / No Preference",
+      "capacity": 4,
+      "tutorsNeeded": 4,
+      "filledCount": 0,
+      "isClosed": false,
+      "description": "Tutorial placement for Grade 12 (Natural Science) in Adama. Gender preference: Both / No Preference. Tutors needed: 4.",
+      "id": "job005",
+      "status": "open",
+      "postedDate": "2026-11-18",
+      "updatedAt": 1795027110155,
+      "curriculum": "Ethiopian National Curriculum"
+    },
+    {
+      "id": "job002",
+      "title": "Grade 8 Ministry Exam Math & General Science Tutor",
+      "grade": "Grade 8 (Regional Ministry Exam)",
+      "subject": "Mathematics, General Science & English",
+      "curriculum": "Ethiopian National Curriculum",
+      "location": "CMC Michael, Addis Ababa (In-Person)",
+      "rate": "Per Company Scale",
+      "monthlyEstimate": 7200,
+      "schedule": "Saturday & Sunday mornings",
+      "description": "Help an 8th-grade student solidify math foundations, problem-solving skills, and preparation for upcoming city-wide assessment exams.",
+      "status": "open",
+      "postedDate": "2026-09-12",
+      "requirements": "Patient tutor with previous middle-school tutoring references.",
+      "genderPreference": "Female",
+      "capacity": 1,
+      "tutorsNeeded": 1,
+      "filledCount": 1,
+      "isClosed": false,
+      "updatedAt": 1795026999580
+    },
+    {
+      "id": "job003",
+      "title": "Cambridge IGCSE Extended Mathematics & Physics",
+      "grade": "IGCSE (International Curriculum)",
+      "subject": "Pure Math 0580 & Physics 0625",
+      "curriculum": "Cambridge IGCSE",
+      "location": "Sarbet / Old Airport (In-Person or Hybrid)",
+      "rate": "Per Company Scale",
+      "monthlyEstimate": 13000,
+      "schedule": "Tuesday, Thursday, Saturday",
+      "description": "Family seeking an instructor fluent in English with direct familiarity with British Cambridge International Curriculum past-paper marking schemes.",
+      "status": "open",
+      "postedDate": "2026-09-14",
+      "requirements": "Must have past experience teaching Cambridge syllabus.",
+      "genderPreference": "Both / No Preference",
+      "capacity": 3,
+      "tutorsNeeded": 3,
+      "filledCount": 0,
+      "isClosed": false,
+      "updatedAt": 1794834363833
+    },
+    {
+      "id": "job004",
+      "title": "Elementary Foundation Tutor (Math & Amharic Literacy)",
+      "grade": "Grade 4",
+      "subject": "Elementary Mathematics & Amharic Reading",
+      "curriculum": "Ethiopian National Curriculum",
+      "location": "Kazanchis, Addis Ababa",
+      "rate": "Per Company Scale",
+      "monthlyEstimate": 4800,
+      "schedule": "Monday & Thursday afternoons",
+      "description": "Encouraging tutor needed to boost confidence and handwriting/reading fluency in a friendly home environment.",
+      "status": "open",
+      "postedDate": "2026-09-15",
+      "genderPreference": "Both / No Preference",
+      "capacity": 1,
+      "tutorsNeeded": 1,
+      "filledCount": 0,
+      "isClosed": false,
+      "updatedAt": 1794834363833
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1795026941661",
+      "jobId": "job001",
+      "jobTitle": "Grade 12 Physics & Chemistry National Exam Preparation",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "tutorPhone": "0908 090 687",
+      "coverNote": "Direct application by tutor00026 for Grade 12 Physics & Chemistry National Exam Preparation (Physics & Chemistry, Grade 12 (Natural Science)). Available immediately.",
+      "status": "approved",
+      "commissionStatus": "approved",
+      "appliedDate": "2026-11-18",
+      "updatedAt": 1795027622780,
+      "commissionChoice": "60_percent_first_month",
+      "commissionMethod": "Commercial Bank of Ethiopia (CBE)",
+      "commissionReference": "ruyti678",
+      "commissionReceiptUrl": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795027351256"
+    },
+    {
+      "id": "app-1795026944964",
+      "jobId": "job002",
+      "jobTitle": "Grade 8 Ministry Exam Math & General Science Tutor",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "tutorPhone": "0908 090 687",
+      "coverNote": "Direct application by tutor00026 for Grade 8 Ministry Exam Math & General Science Tutor (Mathematics, General Science & English, Grade 8 (Regional Ministry Exam)). Available immediately.",
+      "status": "declined",
+      "commissionStatus": "unpaid",
+      "appliedDate": "2026-11-18",
+      "updatedAt": 1795027034454
+    }
+  ],
+  "reports": [
+    {
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "studentName": "Grade 12 Physics & Chemistry National Exam Preparation",
+      "parentEmail": "",
+      "month": "Second Month (Tikimt / Month 2)",
+      "totalHours": 16,
+      "overallScore": "Excellent (Straight A / 90%+)",
+      "strengths": "excellent ",
+      "improvements": "week",
+      "reportPdfUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1795027531450",
+      "reportPdfFileName": "Chapter II(2023SE) (2).pdf",
+      "reportPdfFileSizeMb": "1.01 MB",
+      "id": "rep-1795027533454",
+      "status": "approved_for_parent",
+      "parentDecision": "pending",
+      "submittedDate": "2026-11-18",
+      "updatedAt": 1795027650146,
+      "adminNotes": "Declined by Administrator. Please review hours and feedback.",
+      "adminApprovedDate": "2026-11-18"
+    }
+  ],
+  "parents": [
+    {
+      "id": "AP5742",
+      "submittedAt": "2026-12-01T16:38:02.988Z",
+      "registrationDate": "2026-12-01T16:38:02.988Z",
+      "createdAt": 1796143082988,
+      "updatedAt": 1796143125588,
+      "studentFullName": "student0001",
+      "parentFullName": "parent0001",
+      "email": "parent0001@gmail.com",
+      "password": "123ASas$$",
+      "phoneNumber1": "0989 898 980",
+      "phoneNumber2": "0989 898 978",
+      "telegramUsername": "@parent0001",
+      "availableCommunicationTime": [
+        "Morning 2:00-6:00Local Time"
+      ],
+      "communicationMethod": [
+        "Voice Mail(Direct Calling)"
+      ],
+      "city": "Addis Ababa",
+      "subcity": "Bole",
+      "specificArea": "CMC",
+      "landmark": "Edna Mall",
+      "deliveryMode": "In-Person / Physical: Tutors go to the student's home",
+      "studentGradeLevel": [
+        "Grade 8"
+      ],
+      "studentCurrentSchool": "Local School",
+      "requestedSubjects": "Mathematics, General Science, English",
+      "tutorProgramSubscription": [
+        "National School",
+        "Exam Preparation",
+        "\u12a8Playbased School \u1300\u121d\u122e \u1208\u12a2\u1295\u1270\u122d\u1293\u123d\u1293\u120d \u12ab\u122a\u12a9\u1208\u121d",
+        "\u12aa\u12ed\u1266\u122d\u12f5",
+        "\u130a\u1273\u122d",
+        "\u1208\u1270\u1348\u1273\u129d \u1270\u121b\u122a\u12ce\u127d \u120d\u12e9 \u12e8\u1235\u1290 \u120d\u1266\u1293 \u12f5\u130b\u134d",
+        "\u120d\u12e9 \u134d\u120b\u130e\u1275 \u1275\u121d\u1205\u122d\u1275(Special need education support(down's syndrome))"
+      ],
+      "nationalCurriculumGrade": "",
+      "intlCurriculumName": "",
+      "intlCurriculumGradeText": "year1",
+      "nationalExamGrade": "",
+      "checkpointIntlName": "",
+      "checkpointGradeText": "",
+      "specialNeedsTypes": [
+        "Hearing Impairment / Deafness"
+      ],
+      "specialNeedsCustomText": "",
+      "tutorDaysPerWeek": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "tutorPreferredTimeBlock": [
+        "Afternoon"
+      ],
+      "hourlySubscriptionTier": "2 hour per day",
+      "yearlyPlanCommitment": "1-6 Months",
+      "additionalNotes": "good.",
+      "transactionReference": "",
+      "receiptScreenshotUrl": "",
+      "profilePictureUrl": "/api/uploads/doc-771203fb78e52ea3b78a.jpg",
+      "avatarUrl": "/api/uploads/doc-771203fb78e52ea3b78a.jpg",
+      "paymentMethod": "Commercial Bank of Ethiopia (CBE)",
+      "status": "verified",
+      "profilePhotoUrl": "/api/uploads/doc-771203fb78e52ea3b78a.jpg",
+      "role": "parent"
+    }
+  ],
+  "tutorRegistrations": [
+    {
+      "id": "AT4741",
+      "submittedAt": "2026-11-17T09:46:49.957Z",
+      "createdAt": 1794908809957,
+      "updatedAt": 1795026887024,
+      "profilePictureUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "profilePhotoUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "avatarUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+      "fullName": "tutor00026",
+      "gender": "Male",
+      "phoneNumber": "0908 090 687",
+      "mobileNumber": "0967 564 590",
+      "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+      "specificArea": "CMC",
+      "email": "tutor00026@gmail.com",
+      "password": "123ASas$$",
+      "telegramUsername": "@tutor00026",
+      "religion": "Orthodox",
+      "qualificationTier": "BSc/BA/LLB",
+      "fieldOfStudy": "software",
+      "studentAcademicYear": "",
+      "tutorTeachingPreferences": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "jobSitePreference": [
+        "In Person/On site"
+      ],
+      "expNationalCurriculum": "Yes",
+      "yearsOfExperience": "1-3 Years",
+      "expInternationalCurriculum": "No",
+      "internationalCurriculums": [],
+      "leadershipExperience": "Yes",
+      "preferredLocations": [
+        "Bole",
+        "CMC / Ayat",
+        "Bole Medhanialem"
+      ],
+      "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+      "universityStudentIdUrl": "",
+      "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+      "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+      "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+      "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+      "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+      "documents": [
+        {
+          "field": "highestTierDocUrl",
+          "key": "highestTierDocUrl",
+          "category": "highestTierDocUrl",
+          "name": "SWE_Dormitary_request_letter.pdf",
+          "url": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+          "type": "application/pdf",
+          "size": 188084,
+          "uploadedAt": null
+        },
+        {
+          "field": "tempoUrl",
+          "key": "tempoUrl",
+          "category": "tempoUrl",
+          "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+          "url": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+          "type": "application/pdf",
+          "size": 161202,
+          "uploadedAt": null
+        },
+        {
+          "field": "transcriptUrl",
+          "key": "transcriptUrl",
+          "category": "transcriptUrl",
+          "name": "Dormitory_Request_CSE_SWE.pdf",
+          "url": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+          "type": "application/pdf",
+          "size": 301966,
+          "uploadedAt": null
+        },
+        {
+          "field": "entranceExamUrl",
+          "key": "entranceExamUrl",
+          "category": "entranceExamUrl",
+          "name": "Chapter II(2023SE) (2).pdf",
+          "url": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+          "type": "application/pdf",
+          "size": 1060656,
+          "uploadedAt": null
+        },
+        {
+          "field": "cvResumeUrl",
+          "key": "cvResumeUrl",
+          "category": "cvResumeUrl",
+          "name": "SEng2028 Database Course outline.pdf",
+          "url": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+          "type": "application/pdf",
+          "size": 640246,
+          "uploadedAt": null
+        },
+        {
+          "field": "nationalIdUrl",
+          "key": "nationalIdUrl",
+          "category": "nationalIdUrl",
+          "name": "Assignment .pdf",
+          "url": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+          "type": "application/pdf",
+          "size": 179901,
+          "uploadedAt": null
+        },
+        {
+          "field": "membershipReceiptUrl",
+          "key": "membershipReceiptUrl",
+          "category": "membershipReceiptUrl",
+          "name": "membershipReceiptUrl",
+          "url": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211",
+          "type": "image/jpeg",
+          "size": 0,
+          "uploadedAt": 1795026887024
+        }
+      ],
+      "coverLetterText": "good.",
+      "documentMeta": {
+        "highestTierDocUrl": {
+          "name": "SWE_Dormitary_request_letter.pdf",
+          "size": 188084,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:10.996Z",
+          "sha256Hash": "e410b5c7f746ed32be4dd678bf7c64f01f3163fdea59c860269b9856650eca7c",
+          "url": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996"
+        },
+        "tempoUrl": {
+          "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+          "size": 161202,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:48.696Z",
+          "sha256Hash": "89da8a2524df1519701e5b680a6a6731597f5caae4975d8f988bc3803c0bbd8b",
+          "url": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696"
+        },
+        "transcriptUrl": {
+          "name": "Dormitory_Request_CSE_SWE.pdf",
+          "size": 301966,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:20.569Z",
+          "sha256Hash": "d499dc35a48e9c2ba95c33d40712b0fea15e4df5dcb2dcb3419e8d84731baf8a",
+          "url": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569"
+        },
+        "entranceExamUrl": {
+          "name": "Chapter II(2023SE) (2).pdf",
+          "size": 1060656,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:45:50.409Z",
+          "sha256Hash": "a60e578f86916fa533f3e252669113cb30710570bea662e58b5a2d189f12eea2",
+          "url": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409"
+        },
+        "cvResumeUrl": {
+          "name": "SEng2028 Database Course outline.pdf",
+          "size": 640246,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:32:44.213Z",
+          "sha256Hash": "ea89a127c7b967a0904b6d1692de9ea8ef304d27f1cfcfc46eaf9dac87036b6a",
+          "url": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213"
+        },
+        "nationalIdUrl": {
+          "name": "Assignment .pdf",
+          "size": 179901,
+          "type": "application/pdf",
+          "uploadedAt": "2026-11-17T09:46:40.107Z",
+          "sha256Hash": "d0e660be8037e004d818bbda5700ee9b9e7bc5d6ed74f8018dfd14caebcae093",
+          "url": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106"
+        },
+        "membershipReceiptUrl": {
+          "url": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211",
+          "name": "membershipReceiptUrl",
+          "type": "image/jpeg",
+          "size": 0
+        }
+      },
+      "agreedTerms": true,
+      "commissionModel": "60_percent_first_month",
+      "status": "approved",
+      "profileStatus": "PROFILE_APPROVED",
+      "membership500Status": "VERIFIED",
+      "accreditationStatus": "approved",
+      "membershipStatus": "verified",
+      "role": "tutor",
+      "membershipMethod": "Commercial Bank of Ethiopia (CBE)",
+      "membershipReference": "fghkgklhuo8807",
+      "membershipReceiptUrl": "/api/uploads/doc-17cf98f9f65f84c07711.jpg?v=1795026814211"
+    },
+    {
+      "id": "AT2199",
+      "submittedAt": "2026-11-18T22:05:59.900Z",
+      "createdAt": 1795039559900,
+      "updatedAt": 1795039560193,
+      "profilePictureUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "profilePhotoUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "avatarUrl": "/api/uploads/doc-2df0f4f66ea51ee7d6f4.png?v=1795039442405",
+      "fullName": "tutor00027",
+      "gender": "Male",
+      "phoneNumber": "0978 675 645",
+      "mobileNumber": "0989 786 756",
+      "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+      "specificArea": "CMC",
+      "email": "tutor00027@gmail.com",
+      "password": "123ASas$$",
+      "telegramUsername": "@tutor00027",
+      "religion": "Orthodox",
+      "qualificationTier": "BSc/BA/LLB",
+      "fieldOfStudy": "software",
+      "studentAcademicYear": "",
+      "tutorTeachingPreferences": [
+        "Grade 5-Grade 8",
+        "Grade 9-Grade 10",
+        "Exam Preparation"
+      ],
+      "jobSitePreference": [
+        "In Person/On site"
+      ],
+      "expNationalCurriculum": "Yes",
+      "yearsOfExperience": "1-3 Years",
+      "expInternationalCurriculum": "No",
+      "internationalCurriculums": [],
+      "leadershipExperience": "Yes",
+      "preferredLocations": [
+        "Bole",
+        "CMC / Ayat",
+        "Rwanda"
+      ],
+      "nationalIdUrl": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750",
+      "universityStudentIdUrl": "",
+      "cvResumeUrl": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770",
+      "highestTierDocUrl": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697",
+      "tempoUrl": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262",
+      "transcriptUrl": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281",
+      "entranceExamUrl": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883",
+      "documents": [
+        {
+          "field": "highestTierDocUrl",
+          "key": "highestTierDocUrl",
+          "category": "highestTierDocUrl",
+          "name": "chapter2-3.pdf",
+          "url": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697",
+          "type": "application/pdf",
+          "size": 1230466,
+          "uploadedAt": null
+        },
+        {
+          "field": "tempoUrl",
+          "key": "tempoUrl",
+          "category": "tempoUrl",
+          "name": "chapter2-7(Schedule).pdf",
+          "url": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262",
+          "type": "application/pdf",
+          "size": 896820,
+          "uploadedAt": null
+        },
+        {
+          "field": "transcriptUrl",
+          "key": "transcriptUrl",
+          "category": "transcriptUrl",
+          "name": "chapter2-5.pdf",
+          "url": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281",
+          "type": "application/pdf",
+          "size": 1071232,
+          "uploadedAt": null
+        },
+        {
+          "field": "entranceExamUrl",
+          "key": "entranceExamUrl",
+          "category": "entranceExamUrl",
+          "name": "chapter2-9(Schedule).pdf",
+          "url": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883",
+          "type": "application/pdf",
+          "size": 923412,
+          "uploadedAt": null
+        },
+        {
+          "field": "cvResumeUrl",
+          "key": "cvResumeUrl",
+          "category": "cvResumeUrl",
+          "name": "chapter2-6(Schedule).pdf",
+          "url": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770",
+          "type": "application/pdf",
+          "size": 718447,
+          "uploadedAt": null
+        },
+        {
+          "field": "nationalIdUrl",
+          "key": "nationalIdUrl",
+          "category": "nationalIdUrl",
+          "name": "chapter1-1.pdf",
+          "url": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750",
+          "type": "application/pdf",
+          "size": 922280,
+          "uploadedAt": null
+        }
+      ],
+      "coverLetterText": "good.",
+      "documentMeta": {
+        "highestTierDocUrl": {
+          "name": "chapter2-3.pdf",
+          "size": 1230466,
+          "type": "application/pdf",
+          "category": "highestTierDocUrl",
+          "uploadedAt": "2026-11-18T22:05:19.697Z",
+          "sha256Hash": "158f85119bd53a5ee6bb583db0eec8314056249cbb9b429a109d0f4e157a65ba",
+          "url": "/api/uploads/doc-47802b7d48cbc835fedd.pdf?v=1795039519697"
+        },
+        "tempoUrl": {
+          "name": "chapter2-7(Schedule).pdf",
+          "size": 896820,
+          "type": "application/pdf",
+          "category": "tempoUrl",
+          "uploadedAt": "2026-11-18T22:05:38.262Z",
+          "sha256Hash": "d5bad1bb19efd57ac9fb7942f6c02ebf2f02cea96ab75613a7f7c1e24397074a",
+          "url": "/api/uploads/doc-d0cf9c4dd732d9d872b4.pdf?v=1795039538262"
+        },
+        "transcriptUrl": {
+          "name": "chapter2-5.pdf",
+          "size": 1071232,
+          "type": "application/pdf",
+          "category": "transcriptUrl",
+          "uploadedAt": "2026-11-18T22:05:25.281Z",
+          "sha256Hash": "49977dee141a71f88f7597afaa02f012be4dd52aeda19ad0eda2447320f19de5",
+          "url": "/api/uploads/doc-0e9c12037eebf33e03c3.pdf?v=1795039525281"
+        },
+        "entranceExamUrl": {
+          "name": "chapter2-9(Schedule).pdf",
+          "size": 923412,
+          "type": "application/pdf",
+          "category": "entranceExamUrl",
+          "uploadedAt": "2026-11-18T22:05:43.883Z",
+          "sha256Hash": "dfe46968c32a7210c4e3999afe2741f511a02440b26f0fd0905a2fd3f2db993f",
+          "url": "/api/uploads/doc-6632ec22b5134e499810.pdf?v=1795039543883"
+        },
+        "cvResumeUrl": {
+          "name": "chapter2-6(Schedule).pdf",
+          "size": 718447,
+          "type": "application/pdf",
+          "category": "cvResumeUrl",
+          "uploadedAt": "2026-11-18T22:05:31.770Z",
+          "sha256Hash": "a010a5e3f33b5c378d69cbcef9461d8ea800287c47fb48e29d869e40fe96921d",
+          "url": "/api/uploads/doc-da52a41128f5ffe74724.pdf?v=1795039531770"
+        },
+        "nationalIdUrl": {
+          "name": "chapter1-1.pdf",
+          "size": 922280,
+          "type": "application/pdf",
+          "category": "nationalIdUrl",
+          "uploadedAt": "2026-11-18T22:05:49.750Z",
+          "sha256Hash": "363ae1bb006a10ee8a91b26a0f817b0063279537a619c5f4f6af503435116f3c",
+          "url": "/api/uploads/doc-2c3ccd4b4878889f81da.pdf?v=1795039549750"
+        },
+        "profilePhotoUrl": {
+          "name": "ABCAbebePicture.png",
+          "size": 92821,
+          "type": "image/png",
+          "category": "profilePhotoUrl",
+          "uploadedAt": "2026-11-18T22:05:59.900Z"
+        }
+      },
+      "agreedTerms": true,
+      "commissionModel": "60_percent_first_month",
+      "status": "pending_review",
+      "profileStatus": "PENDING_VERIFICATION",
+      "membership500Status": "UNPAID",
+      "accreditationStatus": "pending",
+      "membershipStatus": "unpaid"
+    }
+  ],
+  "subAdmins": [],
+  "payouts": [
+    {
+      "id": "payout-1795027730087",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "tutorPhone": "0908 090 687",
+      "studentName": "Grade 12 Physics & Chemistry National Exam Preparation (Grade 12 (Natural Science))",
+      "month": "Second Month (Tikimt / Month 2)",
+      "teachingHours": 16,
+      "amount": 4800,
+      "method": "Commercial Bank of Ethiopia (CBE)",
+      "reference": "CBE-PAY-932794",
+      "receiptScreenshotUrl": "",
+      "notes": "Monthly payment for Second Month (Tikimt / Month 2) (16 hours). Well done!",
+      "disbursedDate": "2026-11-18",
+      "status": "received",
+      "updatedAt": 1795027730087
+    }
+  ],
+  "dailyAttendanceLogs": [
+    {
+      "id": "att-1795027411203",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "studentName": "Grade 12 Physics & Chemistry National Exam Preparation",
+      "parentEmail": "",
+      "date": "2026-11-18",
+      "hours": "2",
+      "subject": "Physics & Chemistry",
+      "topicsCovered": "math",
+      "parentConfirmationStatus": "pending",
+      "strengths": "good.",
+      "improvements": "weak.",
+      "screenshotUrl": "",
+      "fileSizeMb": "0.10 MB",
+      "status": "verified",
+      "submittedAt": "2026-11-18T18:43:31.203Z",
+      "updatedAt": 1795027689862
+    },
+    {
+      "id": "att-1795027461682",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "studentName": "Grade 12 Physics & Chemistry National Exam Preparation",
+      "parentEmail": "",
+      "date": "2026-11-18",
+      "hours": "2",
+      "subject": "Physics & Chemistry",
+      "topicsCovered": "math",
+      "parentConfirmationStatus": "pending",
+      "strengths": "excellent",
+      "improvements": "week",
+      "screenshotUrl": "",
+      "fileSizeMb": "0.10 MB",
+      "status": "rejected",
+      "submittedAt": "2026-11-18T18:44:21.682Z",
+      "updatedAt": 1795027683286,
+      "rejectionReason": "improve"
+    }
+  ],
+  "parentTutorRequests": [
+    {
+      "id": "req-AO0001",
+      "parentId": "AO0001",
+      "parentName": "parent0001",
+      "parentEmail": "parent0001@gmail.com",
+      "parentPhone": "0989 898 980",
+      "studentName": "student0001",
+      "grade": "Grade 8",
+      "gradeLevel": "Grade 8",
+      "subjects": "Mathematics, General Science, English",
+      "curriculum": "National School, Exam Preparation, \u12a8Playbased School \u1300\u121d\u122e \u1208\u12a2\u1295\u1270\u122d\u1293\u123d\u1293\u120d \u12ab\u122a\u12a9\u1208\u121d, \u12aa\u12ed\u1266\u122d\u12f5, \u130a\u1273\u122d, \u1208\u1270\u1348\u1273\u129d \u1270\u121b\u122a\u12ce\u127d \u120d\u12e9 \u12e8\u1235\u1290 \u120d\u1266\u1293 \u12f5\u130b\u134d, \u120d\u12e9 \u134d\u120b\u130e\u1275 \u1275\u121d\u1205\u122d\u1275(Special need education support(down's syndrome))",
+      "location": "Bole, CMC",
+      "landmark": "Edna Mall",
+      "schedule": "Monday, Wednesday, Friday (Afternoon)",
+      "preferredSchedule": "Monday, Wednesday, Friday (Afternoon)",
+      "notes": "good.",
+      "status": "PENDING_VERIFICATION",
+      "submittedAt": "2026-12-01T16:38:02.988Z",
+      "createdAt": 1796143082989,
+      "updatedAt": 1796143082989
+    }
+  ],
+  "parentInquiries": [],
+  "tutorResignations": [
+    {
+      "id": "resign-1795027811682",
+      "tutorId": "AT4741",
+      "tutorName": "tutor00026",
+      "tutorEmail": "tutor00026@gmail.com",
+      "tutorPhone": "0908 090 687",
+      "placementName": "Grade 12 Physics & Chemistry National Exam Preparation (Grade 12 (Natural Science))",
+      "reason": "apologize.",
+      "resignedAt": "2026-11-18T18:50:11.682Z",
+      "status": "submitted",
+      "updatedAt": 1795027811005
+    }
+  ],
+  "auditHistory": [
+    {
+      "id": "rev-1795026592817-z48k",
+      "commit_hash": "1a898e7",
+      "timestamp": "2026-11-18T18:29:52.817Z",
+      "unix_time": 1795026592817,
+      "action_type": "STATUS_CHANGE",
+      "collection": "tutor",
+      "entity_type": "tutor",
+      "target_id": "AT4741",
+      "entity_id": "AT4741",
+      "target_label": "Tutor: tutor00026",
+      "entity_label": "Tutor: tutor00026",
+      "summary": "Approved tutor accreditation for tutor00026 (directed to 500 ETB Membership Fee Desk)",
+      "author_id": "admin-super-1",
+      "author_name": "Super Admin",
+      "author_role": "super_admin",
+      "ip_address": "196.188.240.18",
+      "previous_state": {
+        "id": "AT4741",
+        "name": "tutor00026",
+        "fullName": "tutor00026",
+        "email": "tutor00026@gmail.com",
+        "phone": "0908 090 687",
+        "phoneNumber": "0908 090 687",
+        "mobileNumber": "0967 564 590",
+        "telegramUsername": "@tutor00026",
+        "gender": "Male",
+        "religion": "Orthodox",
+        "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+        "specificArea": "CMC",
+        "qualificationTier": "BSc/BA/LLB",
+        "fieldOfStudy": "software",
+        "studentAcademicYear": "",
+        "yearsOfExperience": "1-3 Years",
+        "tutorTeachingPreferences": [
+          "Grade 5-Grade 8",
+          "Grade 9-Grade 10",
+          "Exam Preparation"
+        ],
+        "preferredLocations": [
+          "Bole",
+          "CMC / Ayat",
+          "Bole Medhanialem"
+        ],
+        "internationalCurriculums": [],
+        "avatarUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "profilePictureUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "profilePhotoUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "specialties": [
+          "Grade 5-Grade 8",
+          "Grade 9-Grade 10",
+          "Exam Preparation"
+        ],
+        "education": "BSc/BA/LLB in software",
+        "profileStatus": "PENDING_VERIFICATION",
+        "membership500Status": "UNPAID",
+        "accreditationStatus": "pending",
+        "membershipStatus": "unpaid",
+        "membershipMethod": "Commercial Bank of Ethiopia (CBE)",
+        "membershipReference": "",
+        "membershipDate": "2026-11-17",
+        "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+        "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+        "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+        "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+        "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+        "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+        "universityStudentIdUrl": "",
+        "documents": {
+          "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+          "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+          "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+          "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+          "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+          "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+          "universityStudentIdUrl": ""
+        },
+        "coverLetterText": "good.",
+        "documentMeta": {
+          "highestTierDocUrl": {
+            "name": "SWE_Dormitary_request_letter.pdf",
+            "size": 188084,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:10.996Z",
+            "sha256Hash": "e410b5c7f746ed32be4dd678bf7c64f01f3163fdea59c860269b9856650eca7c"
+          },
+          "tempoUrl": {
+            "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+            "size": 161202,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:48.696Z",
+            "sha256Hash": "89da8a2524df1519701e5b680a6a6731597f5caae4975d8f988bc3803c0bbd8b"
+          },
+          "transcriptUrl": {
+            "name": "Dormitory_Request_CSE_SWE.pdf",
+            "size": 301966,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:20.569Z",
+            "sha256Hash": "d499dc35a48e9c2ba95c33d40712b0fea15e4df5dcb2dcb3419e8d84731baf8a"
+          },
+          "entranceExamUrl": {
+            "name": "Chapter II(2023SE) (2).pdf",
+            "size": 1060656,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:45:50.409Z",
+            "sha256Hash": "a60e578f86916fa533f3e252669113cb30710570bea662e58b5a2d189f12eea2"
+          },
+          "cvResumeUrl": {
+            "name": "SEng2028 Database Course outline.pdf",
+            "size": 640246,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:44.213Z",
+            "sha256Hash": "ea89a127c7b967a0904b6d1692de9ea8ef304d27f1cfcfc46eaf9dac87036b6a"
+          },
+          "nationalIdUrl": {
+            "name": "Assignment .pdf",
+            "size": 179901,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:46:40.107Z",
+            "sha256Hash": "d0e660be8037e004d818bbda5700ee9b9e7bc5d6ed74f8018dfd14caebcae093"
+          }
+        },
+        "submittedAt": "2026-11-17T09:46:49.957Z",
+        "createdAt": 1794908809957,
+        "updatedAt": 1794908810825,
+        "deletedDocFields": {}
+      },
+      "new_state": {
+        "id": "AT4741",
+        "name": "tutor00026",
+        "fullName": "tutor00026",
+        "email": "tutor00026@gmail.com",
+        "phone": "0908 090 687",
+        "phoneNumber": "0908 090 687",
+        "mobileNumber": "0967 564 590",
+        "telegramUsername": "@tutor00026",
+        "gender": "Male",
+        "religion": "Orthodox",
+        "city": "Addis Ababa - Bole (CMC, Landmark: Edna Mall)",
+        "specificArea": "CMC",
+        "qualificationTier": "BSc/BA/LLB",
+        "fieldOfStudy": "software",
+        "studentAcademicYear": "",
+        "yearsOfExperience": "1-3 Years",
+        "tutorTeachingPreferences": [
+          "Grade 5-Grade 8",
+          "Grade 9-Grade 10",
+          "Exam Preparation"
+        ],
+        "preferredLocations": [
+          "Bole",
+          "CMC / Ayat",
+          "Bole Medhanialem"
+        ],
+        "internationalCurriculums": [],
+        "avatarUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "profilePictureUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "profilePhotoUrl": "/api/uploads/doc-4db9df0351301cf72cbf.png?v=1794907854901",
+        "specialties": [
+          "Grade 5-Grade 8",
+          "Grade 9-Grade 10",
+          "Exam Preparation"
+        ],
+        "education": "BSc/BA/LLB in software",
+        "profileStatus": "PROFILE_APPROVED",
+        "membership500Status": "UNPAID",
+        "accreditationStatus": "approved",
+        "membershipStatus": "unpaid",
+        "membershipMethod": "Commercial Bank of Ethiopia (CBE)",
+        "membershipReference": "",
+        "membershipDate": "2026-11-17",
+        "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+        "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+        "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+        "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+        "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+        "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+        "universityStudentIdUrl": "",
+        "documents": {
+          "highestTierDocUrl": "/api/uploads/doc-5ad1f76933d423c92164.pdf?v=1794907930996",
+          "tempoUrl": "/api/uploads/doc-1e7c681e40067b936584.pdf?v=1794907968696",
+          "transcriptUrl": "/api/uploads/doc-932e04befa4a72c7e2ff.pdf?v=1794907940569",
+          "entranceExamUrl": "/api/uploads/doc-a06f3f5deea1bbdf2d67.pdf?v=1794908750409",
+          "cvResumeUrl": "/api/uploads/doc-19c55bdae27b714a076c.pdf?v=1794907964213",
+          "nationalIdUrl": "/api/uploads/doc-b8269e73c7ada643f4f3.pdf?v=1794908800106",
+          "universityStudentIdUrl": ""
+        },
+        "coverLetterText": "good.",
+        "documentMeta": {
+          "highestTierDocUrl": {
+            "name": "SWE_Dormitary_request_letter.pdf",
+            "size": 188084,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:10.996Z",
+            "sha256Hash": "e410b5c7f746ed32be4dd678bf7c64f01f3163fdea59c860269b9856650eca7c"
+          },
+          "tempoUrl": {
+            "name": "ASTU_ID_Replacement_System_SRS-v5.PDF",
+            "size": 161202,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:48.696Z",
+            "sha256Hash": "89da8a2524df1519701e5b680a6a6731597f5caae4975d8f988bc3803c0bbd8b"
+          },
+          "transcriptUrl": {
+            "name": "Dormitory_Request_CSE_SWE.pdf",
+            "size": 301966,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:20.569Z",
+            "sha256Hash": "d499dc35a48e9c2ba95c33d40712b0fea15e4df5dcb2dcb3419e8d84731baf8a"
+          },
+          "entranceExamUrl": {
+            "name": "Chapter II(2023SE) (2).pdf",
+            "size": 1060656,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:45:50.409Z",
+            "sha256Hash": "a60e578f86916fa533f3e252669113cb30710570bea662e58b5a2d189f12eea2"
+          },
+          "cvResumeUrl": {
+            "name": "SEng2028 Database Course outline.pdf",
+            "size": 640246,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:32:44.213Z",
+            "sha256Hash": "ea89a127c7b967a0904b6d1692de9ea8ef304d27f1cfcfc46eaf9dac87036b6a"
+          },
+          "nationalIdUrl": {
+            "name": "Assignment .pdf",
+            "size": 179901,
+            "type": "application/pdf",
+            "uploadedAt": "2026-11-17T09:46:40.107Z",
+            "sha256Hash": "d0e660be8037e004d818bbda5700ee9b9e7bc5d6ed74f8018dfd14caebcae093"
+          }
+        },
+        "submittedAt": "2026-11-17T09:46:49.957Z",
+        "createdAt": 1794908809957,
+        "updatedAt": 1795026591442,
+        "deletedDocFields": {},
+        "status": "approved"
+      },
+      "is_trashed_item": false,
+      "restored": false,
+      "restored_at": null,
+      "updatedAt": 1795026592644
+    }
+  ],
+  "trashVault": [],
+  "credentials": {
+    "tutor00026@gmail.com": {
+      "email": "tutor00026@gmail.com",
+      "password": "123ASas$$",
+      "role": "tutor",
+      "name": "tutor00026",
+      "updatedAt": 1795035706242
+    },
+    "tutor00027@gmail.com": {
+      "email": "tutor00027@gmail.com",
+      "password": "123ASas$$",
+      "role": "tutor",
+      "name": "tutor00027",
+      "updatedAt": 1795039560103
+    },
+    "admin@adortutorial.com": {
+      "email": "admin@adortutorial.com",
+      "password": "Admin@Ador2026!",
+      "role": "admin",
+      "name": "",
+      "updatedAt": 1795039608258
+    },
+    "parent0001@gmail.com": {
+      "email": "parent0001@gmail.com",
+      "password": "123ASas$$",
+      "role": "parent",
+      "name": "parent0001",
+      "updatedAt": 1796146486872
+    }
+  },
+  "sessions": {},
+  "deletedIds": {},
+  "lastUpdated": 1796146486873
+}

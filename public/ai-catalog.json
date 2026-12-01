@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agenticresourcediscovery.org/schemas/v1/ai-catalog.json",
+  "version": "1.0.0",
+  "name": "Ador Tutorial Center",
+  "description": "Certified private 1-on-1 tutoring network across Ethiopia for KG through University students.",
+  "url": "https://adortutorial.com",
+  "provider": {
+    "name": "Ador Tutorial Center",
+    "url": "https://adortutorial.com",
+    "contact": "info@adortutorial.com"
+  },
+  "capabilities": [
+    {
+      "id": "request-tutor",
+      "name": "Request a Private Tutor",
+      "description": "Intake process for parents and students requesting customized home or online tutoring across Ethiopia.",
+      "type": "form",
+      "actionUrl": "https://adortutorial.com/#register-parent",
+      "toolname": "request_tutor"
+    },
+    {
+      "id": "apply-educator",
+      "name": "Apply as an Educator",
+      "description": "Application pathway for Ethiopian educators, university lecturers, and certified teachers to join the tutor network.",
+      "type": "form",
+      "actionUrl": "https://adortutorial.com/#apply-tutor",
+      "toolname": "apply_educator"
+    },
+    {
+      "id": "job-board",
+      "name": "Live Tutoring Job Board",
+      "description": "Browse and filter active tutoring placements by subject, grade level, and sub-city in Addis Ababa.",
+      "type": "data",
+      "actionUrl": "https://adortutorial.com/#jobs",
+      "toolname": "browse_jobs"
+    }
+  ]
+}
